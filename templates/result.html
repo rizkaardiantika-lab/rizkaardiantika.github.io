@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Result</h2>
+{% if correct %}
+  <p>Correct! +10 points (if you were logged in)</p>
+{% else %}
+  <p>Wrong. Correct answer: {{ correct_answer }}</p>
+{% endif %}
+<p><a href="{{ url_for('quiz') }}">Try another question</a></p>
+{% endblock %}

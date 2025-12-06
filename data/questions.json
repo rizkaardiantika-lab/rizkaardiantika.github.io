@@ -1,0 +1,12 @@
+[
+  {"q": "What is the output of: print(2 + 3 * 4)?", "choices": ["20","14","11","10"], "answer": "C"},
+  {"q": "Which data type is immutable in Python?", "choices": ["List","Dictionary","Tuple","Set"], "answer": "C"},
+  {"q": "What keyword starts a function in Python?", "choices": ["func","def","function","lambda"], "answer": "B"},
+  {"q": "Which HTTP method is used to request data from a server?", "choices": ["POST","PUT","GET","DELETE"], "answer": "C"},
+  {"q": "In HTML, which tag is used for a paragraph?", "choices": ["<div>","<p>","<span>","<h1>"], "answer": "B"},
+  {"q": "What does CSS stand for?", "choices": ["Computer Style Sheets","Cascading Style Sheets","Creative Style Systems","Control Style Sheets"], "answer": "B"},
+  {"q": "Which operator is used for string concatenation in Python?", "choices": ["+","&","concat()","|"], "answer": "A"},
+  {"q": "Which symbol is used to comment a single line in Python?", "choices": ["//","<!--","/*","#"], "answer": "D"},
+  {"q": "Which function converts a string to an integer in Python?", "choices": ["int()","str()","float()","parseInt()"], "answer": "A"},
+  {"q": "Which HTML attribute is used to link an external CSS file?", "choices": ["src","href","link","rel"], "answer": "D"}
+]

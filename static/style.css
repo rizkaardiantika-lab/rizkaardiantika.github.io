@@ -1,0 +1,163 @@
+/* --- Global --- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Header & Navbar --- */
+header {
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #dee2e6;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* --- Navbar Better Style --- */
+nav {
+  text-align: left;
+  margin-top: 10px;
+}
+
+nav a {
+  margin: 0 12px;
+  padding: 6px 10px;
+  text-decoration: none;
+  color: #0d6efd;
+  font-weight: 500;
+  border-radius: 4px;
+  transition: 0.2s;
+}
+
+nav a:hover {
+  background-color: #e9ecef;
+}
+
+/* --- Flash messages --- */
+.flashes {
+  list-style: none;
+  padding: 0;
+}
+
+.flashes li {
+  padding: 10px 15px;
+  margin: 6px 0;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.flashes .success {
+  background: #d4edda;
+  color: #155724;
+}
+
+.flashes .danger {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* --- Tables --- */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 700px;
+  margin-bottom: 20px;
+  background-color: #fff;
+}
+
+th, td {
+  border: 1px solid #dee2e6;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #343a40;
+  color: #fff;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* --- Form elements --- */
+input, select, textarea {
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* --- Centered vertical form layout --- */
+.form-container {
+    width: 100%;
+    max-width: 400px;    
+    margin: 0 auto;      
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+}
+
+.form-container label {
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.form-container button:hover {
+    background-color: #0b5ed7;
+}
+
+/* --- Centered Title --- */
+.page-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* --- Footer --- */
+footer {
+    margin-top: 40px;
+    color: #6c757d;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  nav a {
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+}
